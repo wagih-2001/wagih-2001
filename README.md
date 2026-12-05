@@ -1,48 +1,175 @@
-<h1 align="center" style="border-bottom: none;">Greetings, I'm Wagih Ahmed 👋</h1>
+# 👋 Hi, I'm Wagih Ahmed
 
-<div align="center">
+\<h1 align="center">Junior Full Stack Developer\</h1>
 
-  ##  In A Nutshell :
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&color=9F9AA4&center=true&vCenter=true&width=435&lines=Front+End+Developer" alt="Typing SVG">
-   <h3 style="font-size: 32px;">
-     Crafting and Elevating Seamless User Experiences with React, Next.js, JavaScript, and Modern Front-End Tools to Bring the Web Experiences to Life.
-  </h3>
+\<h3 align="center">   Building Scalable Web Applications with React.js, Next.js, Node.js & NestJS \</h3>
 
-  ## 🔗 Let's Collab :
-  [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:awagih851@gmail.com)
-  [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/wagih-ahmed12/)
-  [![portfolio](https://img.shields.io/badge/Portfolio-1F9AA5?style=for-the-badge&logo=about.me&logoColor=white)](https://portfolio-flax-mu-65.vercel.app/)
-  [![Mostaql](https://img.shields.io/badge/Mostaql-2EC866?style=for-the-badge&logo=freelancer&logoColor=white)](https://mostaql.com/u/Wagih_Ahmed_M/portfolio)
+\<p align="center">   Passionate about building modern, responsive, and reliable web applications.   I enjoy working across the full software development lifecycle — from designing   user interfaces and developing RESTful APIs to database management and deployment. \</p>
+
+\<p align="center">   \<a href="mailto\:awagih851\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a>   \<a href="[https://www.linkedin.com/in/wagih-ahmed12/](https://www.linkedin.com/in/wagih-ahmed12/)">     \<img src="[https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="[https://portfolio-flax-mu-65.vercel.app/](https://portfolio-flax-mu-65.vercel.app/)">     \<img src="[https://img.shields.io/badge/Portfolio-1F9AA5?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Portfolio-1F9AA5?style=for-the-badge\&logo=vercel\&logoColor=white)" />   \</a>   \<a href="[https://github.com/wagih-2001](https://github.com/wagih-2001)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a> \</p>
+
+---
+
+## 👨‍💻 About Me
+
+- 💻 Junior Full Stack Developer focused on **React.js, Next.js, Node.js, and NestJS**.
+- 🚀 Experienced in developing full-stack applications and integrating RESTful APIs.
+- 🏗️ Interested in software architecture, database design, and scalable backend systems.
+- 🔐 Experienced with authentication, authorization, security, and API development.
+- 🎓 B.Sc. in Mathematics and Computer Science from Zagazig University.
+- 🌱 Continuously learning and improving my software engineering skills.
+
+## 💼 Professional Experience
+
+**WordPress Developer — Web Roots**
+\<br/>
+*November 2025 – November 2026 | Remote*
+
+- Developed and customized responsive, multilingual WordPress websites and themes.
+- Worked with HTML, CSS, and JavaScript to implement business requirements.
+- Integrated plugins and improved website functionality, performance, and SEO.
+
+## 🛠️ Technical Skills
+
+### Frontend Development
 
 
-</div>
-
-# Languages :
-[![C++](https://img.shields.io/badge/C++-00599C.svg?style=for-the-badge&logo=cplusplus&logoColor=white)](https://isocpp.org/)
-[![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
-[![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
-[![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
-[![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
 
 
-# Libraries / Frameworks :
-[![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)](https://react.dev/)
-[![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white)](https://redux.js.org/introduction/getting-started)
-[![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white)](https://nextjs.org/)
-[![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)](https://tailwindcss.com/)
-[![Framer Motion](https://img.shields.io/badge/Framer%20Motion-%23FFB300.svg?style=for-the-badge&logo=framer)](https://motion.dev/)
 
-# Technologies / Tools :
-[![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)](https://git-scm.com/)
-[![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white)](https://www.npmjs.com/)
-[![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)](https://www.postman.com/)
-[![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white)](https://vite.dev/)
-[![EJS](https://img.shields.io/badge/ejs-%23B4CA65.svg?style=for-the-badge&logo=ejs&logoColor=black)](https://ejs.co/)
-[![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)](https://ubuntu.com/)
-[![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)](https://vercel.com/)
-[![Strapi](https://img.shields.io/badge/strapi-%232E7EEA.svg?style=for-the-badge&logo=strapi&logoColor=white)](https://strapi.io/)
-[![Stripe](https://img.shields.io/badge/stripe-626CD9.svg?style=for-the-badge&logo=stripe&logoColor=white)](https://stripe.com/)
 
-<p align="center">
-   <img src="https://capsule-render.vercel.app/api?type=waving&color=30:7812f8,100:00D8FF&height=80&section=footer"/>
-</p>
+\
+
+
+### Backend Development
+
+
+
+
+
+\
+
+
+### State Management & Data Fetching
+
+
+
+\
+
+
+### Databases & Caching
+
+
+
+\
+
+
+### Authentication, Security & Validation
+
+
+
+\
+
+
+### Tools & Deployment
+
+
+
+
+
+
+\
+
+
+---
+
+## 🚀 Featured Projects
+
+### 1. E-Commerce Store | Full Stack
+
+A full-stack e-commerce application built with Next.js and NestJS.
+
+**Technologies:** Next.js, React.js, TypeScript, NestJS, MongoDB, Redis, Tailwind CSS.
+
+- Developed modular backend services for authentication, products, categories, carts, coupons, reviews, and orders.
+- Implemented JWT authentication with HttpOnly cookies.
+- Integrated Cloudinary for image management.
+- Used Axios, TanStack Query, and Zustand for frontend data management.
+
+🔗 **Links:**
+
+- [Live Demo](https://e-commerce-store-wagih-2001s-projects.vercel.app/)
+- [Frontend Repository](https://github.com/wagih-2001/E-commerce-Store)
+- [Backend Repository](https://github.com/wagih-2001/E-commerce-nest)
+
+### 2. Job Search Application | Backend API
+
+A recruitment backend supporting job seekers, companies, HR users, and administrators.
+
+**Technologies:** Node.js, Express.js, TypeScript, MongoDB, Mongoose, GraphQL, Socket.IO.
+
+- Developed modular backend architecture and recruitment workflows.
+- Implemented authentication, OTP verification, Google Sign-In, and JWT.
+- Built job search, filtering, pagination, and application management.
+- Integrated Socket.IO for real-time notifications.
+- Used GraphQL for admin operations and implemented security measures.
+
+🔗 [Backend Repository](https://github.com/wagih-2001/Job-Search-App)
+
+### 3. E-Commerce Admin Dashboard | Frontend
+
+An administrative dashboard for managing e-commerce operations.
+
+**Technologies:** React.js, TypeScript, Tailwind CSS, React Router.
+
+- Built a modular frontend architecture.
+- Integrated dashboard interfaces with backend APIs.
+- Developed reusable UI components and responsive layouts.
+- Focused on maintainability and consistent UI design.
+
+🔗 [GitHub Repository](https://github.com/wagih-2001/admin-dashboard)
+
+### 4. Learnfiy | Online Learning Platform
+
+A full-stack online learning platform built with Next.js and Strapi CMS.
+
+**Technologies:** Next.js, Strapi CMS, Clerk, Context API.
+
+- Developed frontend interfaces and integrated backend APIs.
+- Integrated Clerk for authentication.
+- Used Context API for application state management.
+
+🔗 **Links:**
+
+- [Live Demo](https://learnfiy.vercel.app/)
+- [GitHub Repository](https://github.com/wagih-2001/Learnfiy)
+
+---
+
+## 🎓 Education & Training
+
+**Bachelor of Science in Mathematics and Computer Science**
+\<br/>
+Zagazig University | 2021 – 2024
+
+**Backend Development Trainee — Route Academy**
+\<br/>
+February 2026 – October 2026
+
+**Frontend Developer Intern — AlfaQore**
+\<br/>
+August 2025 – November 2025
+
+**WordPress Developer — Web Roots**
+\<br/>
+November 2025 – November 2026
+
+---
+
+## 📫 Let's Connect
+
+I'm always interested in connecting with developers, collaborating on interesting projects, and exploring new opportunities.
+
+\<p align="center">   \<a href="mailto\:awagih851\@gmail.com">Email\</a> •   \<a href="[https://www.linkedin.com/in/wagih-ahmed12/](https://www.linkedin.com/in/wagih-ahmed12/)">LinkedIn\</a> •   \<a href="[https://portfolio-flax-mu-65.vercel.app/](https://portfolio-flax-mu-65.vercel.app/)">Portfolio\</a> •   \<a href="[https://github.com/wagih-2001](https://github.com/wagih-2001)">GitHub\</a> \</p>
+
+\<p align="center">   \<img src="[https://capsule-render.vercel.app/api?type=waving&color=30:7812f8,100:00D8FF&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=30:7812f8,100:00D8FF\&height=100\&section=footer)" /> \</p>
