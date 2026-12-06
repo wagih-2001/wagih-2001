@@ -5,7 +5,7 @@
   ##  In A Nutshell :
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&color=9F9AA4&center=true&vCenter=true&width=435&lines=Full+Stack+Developer" alt="Typing SVG">
    <h3 style="font-size: 32px;">
-building web applications using React.js, Next.js, Node.js, and NestJS. Able to contribute throughout the software development lifecycle, from project planning and requirements analysis to architecture, development, API integration, testing, and deployment. Focused on writing clean, maintainable code and building reliable, user-friendly applications.  </h3>
+### Full Stack Developer passionate about building modern, scalable web applications using React.js, Next.js, Node.js, and NestJS. Experienced in developing responsive user interfaces, designing backend services, building RESTful APIs, and working with databases and modern development tools. Focused on clean code, maintainable architecture, problem-solving, and delivering reliable software solutions.  </h3>
 
   ## 🔗 Let's Collab :
   [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:awagih851@gmail.com)
